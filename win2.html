@@ -3,14 +3,17 @@
     <script>
       let timerID = null;
       function startTimer()
+        //타이머 시작
       {
         timerId = setTimeout("load('https://naver.com')",time);
+        // 이미지에 마우스 올리면 나타내는 툴팁 메시지
         document.getElementById("link").title = "타이머 작동 시작..");
       }
       function cancelTimer() //타이머 취소함수
-      {
-        if(timerID !=null) clearTimeout(timerID); //타이머 중단 }
-      function load(url) { window.locatopn=url;}
+        if(timerID !=null)
+          clearTimeout(timerID); //타이머 중단
+      }
+      function load(url) {window.locatopn=url;}
     </script>
     <body> <br>
       <img id = "link" src = img1.png
